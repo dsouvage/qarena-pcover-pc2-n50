@@ -1,0 +1,56 @@
+{
+  "archive_url": "https://qarena.ai/proofs/pcover/pc2-n50/pauli50-dsouvage.zip",
+  "archive": {
+    "sha256": "764398fe7582d5ff5277c8d5f40efd9a7b09bb60cd7ea96c20d817a94e2f0ae0",
+    "bytes": 101065
+  },
+  "instances": [
+    {
+      "instance": "pcover/pc2-n50",
+      "title": "Pauli coverage, 50 qubits",
+      "result": "18 settings",
+      "url": "https://qarena.ai/b/pcover/leaderboard?i=pc2-n50",
+      "proof": "https://qarena.ai/proofs/pcover/pc2-n50/pauli50-dsouvage.zip",
+      "date": "2026-12-30",
+      "method": "Exact computer-assisted certificate, Python replays & Lean 4.36.0 lemmas"
+    }
+  ],
+  "files": {
+    "Averaging.lean": {
+      "bytes": 11745,
+      "sha256": "942c545f37a4fff1823fd6a5d7869c9b3f1cb57867f6bd9376ed91d62dd77fbd"
+    },
+    "README.md": {
+      "bytes": 3996,
+      "sha256": "eed1dd734fca66de2b5878a33bb33ba96f21503f510342352476ba8c761b44f4"
+    },
+    "Upper.lean": {
+      "bytes": 9634,
+      "sha256": "9b5acc91eab8de0314de72fdcc0c69e83a9d07ee1e3f34969953305f8c57fcf4"
+    },
+    "audit.py": {
+      "bytes": 16235,
+      "sha256": "ae8daf4ead32332a561fa3241a07841368f3b9150cbe62d1b31bf4d9fa74063d"
+    },
+    "check.py": {
+      "bytes": 13926,
+      "sha256": "96745dc9562baba49a64b5cd3728ceb7bb588cad92e9b9fcb3f94914df9b55e3"
+    },
+    "lean-toolchain": {
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    "proof.md": {
+      "bytes": 11458,
+      "sha256": "83704ea11273c1770e80cdf97370fe88177a3ee3fb3dbbbaf3cab17e4df0b95f"
+    },
+    "qarena_auto_research-16.json": {
+      "bytes": 968,
+      "sha256": "f621d7bfa36cc71d9cf02e646683e53ca9b3d681d91f03149551c5384373b6e3"
+    },
+    "weights.json": {
+      "bytes": 204319,
+      "sha256": "400f0f3d6861e4d314e8daf9ea7832d51494159b8a0b5f0affe81be159e98f34"
+    }
+  }
+}
